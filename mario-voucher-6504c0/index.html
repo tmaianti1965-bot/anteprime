@@ -37,8 +37,9 @@
 #mmv .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-family:var(--sans);font-weight:600;
   font-size:16px;text-decoration:none;border-radius:999px;padding:16px 28px;transition:transform .15s,background .15s;cursor:pointer;border:0}
 #mmv .btn:hover{transform:translateY(-1px)}
-#mmv .btn-or{background:var(--or);color:var(--wh)}
-#mmv .btn-or:hover{background:var(--or-d)}
+/* bianco su #EA5B15 = contrasto 3,5: per i testi su fondo arancio si usa l'arancio scuro #C3511B (4,65) */
+#mmv .btn-or{background:var(--or-d);color:var(--wh)}
+#mmv .btn-or:hover{background:#A84414}
 #mmv .btn-ghost{background:transparent;color:var(--an-d);border:1.5px solid var(--an-d)}
 #mmv .btn svg{width:20px;height:20px;flex:none}
 
@@ -112,7 +113,7 @@
 #mmv details p{margin-top:10px;font-size:16px}
 
 /* CTA FINALE + FOOTER */
-#mmv .final{background:var(--or);color:var(--wh);text-align:center}
+#mmv .final{background:var(--or-d);color:var(--wh);text-align:center}
 #mmv .final h2{color:var(--wh)}
 #mmv .final em{color:var(--an-d)}
 #mmv .final .btn{background:var(--wh);color:var(--an-d);margin-top:28px}
